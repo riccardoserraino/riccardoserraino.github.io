@@ -3,6 +3,8 @@ layout: about
 permalink: /
 eyebrow: Automation & Control Engineering · Politecnico di Milano
 tagline: I build the perception and control that let robots understand people and the world around them, from muscle signals to cameras on a field robot.
+location: Milan, Italy
+timezone: Europe/Rome
 profile:
   align: right
   image: profile.webp

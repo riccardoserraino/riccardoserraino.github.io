@@ -7,7 +7,7 @@ The site is built by **GitHub Pages** with **Jekyll**. You edit text files, push
 | What you want to change | File |
 |---|---|
 | Home page intro text | `index.md` (the text under the `---` block) |
-| Timeline, stats, skills, certifications, languages | `_data/cv.yml` |
+| Timeline, skills, certifications, languages | `_data/cv.yml` |
 | Emails, social links, site title | `_config.yml` |
 | A project page | `_projects/<name>.md` |
 | Images | `assets/images/projects/<name>/` |

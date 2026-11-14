@@ -1,15 +1,5 @@
 # Content for the home page, kept in sync with assets/CV.pdf
 
-stats:
-  - value: "105/110"
-    label: BSc final grade
-  - value: "4/4"
-    label: Thesis grade
-  - value: "8.0"
-    label: IELTS Academic (C1)
-  - value: "3"
-    label: Universities, 2 countries
-
 timeline:
   - when: Mar 2026 – Jun 2026
     what: Robotics Team Member, FRE2026

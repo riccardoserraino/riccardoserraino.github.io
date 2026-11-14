@@ -11,7 +11,32 @@ layout: default
     <div class="hero-cta">
       <a class="btn btn--primary" href="{{ '/projects/' | relative_url }}">Explore projects {% include icon.html name="arrow-right" %}</a>
       <a class="btn" href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="file-text" %} Curriculum vitae</a>
+      {% if site.github %}<a class="btn" href="https://github.com/{{ site.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %} GitHub</a>{% endif %}
     </div>
+    {% if page.location %}
+    <p class="hero-meta">
+      <span>{% include icon.html name="map-pin" %} {{ page.location }}</span>
+      <span>{% include icon.html name="clock" %} <time id="local-time" data-tz="{{ page.timezone }}">{{ page.timezone }}</time></span>
+    </p>
+    <script>
+      (function () {
+        var el = document.getElementById('local-time');
+        if (!el || !window.Intl) return;
+        var tz = el.dataset.tz;
+        function tick() {
+          try {
+            var now = new Date();
+            var time = now.toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit' });
+            var zone = new Intl.DateTimeFormat('en-GB', { timeZone: tz, timeZoneName: 'short' })
+              .formatToParts(now).filter(function (p) { return p.type === 'timeZoneName'; })[0];
+            el.textContent = time + ' local time' + (zone ? ' (' + zone.value + ')' : '');
+          } catch (e) {}
+        }
+        tick();
+        setInterval(tick, 30000);
+      })();
+    </script>
+    {% endif %}
   </div>
   {% if page.profile.image %}
   <div class="hero-portrait">
@@ -23,12 +48,6 @@ layout: default
   </div>
   {% endif %}
   <div class="hero-signal">{% include hero-visual.html %}</div>
-</section>
-
-<section class="stats reveal">
-  {% for s in cv.stats %}
-  <div class="stat"><strong>{{ s.value }}</strong><span>{{ s.label }}</span></div>
-  {% endfor %}
 </section>
 
 <section class="section about">
