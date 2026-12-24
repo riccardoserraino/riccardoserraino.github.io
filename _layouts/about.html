@@ -63,10 +63,11 @@ layout: default
     <a class="link-arrow" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow-right" %}</a>
   </div>
   <div class="grid grid--home">
-    {% assign msc = site.projects | where: "degree", "msc" | sort: "order" %}
-    {% assign bsc = site.projects | where: "degree", "bsc" | sort: "order" %}
-    {% for p in msc limit:1 %}{% include project-card.html project=p %}{% endfor %}
-    {% for p in bsc limit:2 %}{% include project-card.html project=p %}{% endfor %}
+    {% comment %} The projects shown here are listed in _data/cv.yml under "selected_work" {% endcomment %}
+    {% for name in cv.selected_work %}
+      {% assign wanted = '/projects/' | append: name | append: '/' %}
+      {% for p in site.projects %}{% if p.url == wanted %}{% include project-card.html project=p %}{% endif %}{% endfor %}
+    {% endfor %}
   </div>
 </section>
 

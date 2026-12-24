@@ -1,5 +1,12 @@
 # Content for the home page, kept in sync with assets/CV.pdf
 
+# Projects shown under "Selected work" on the home page, in this order.
+# Use the project's file name in _projects/ without ".md".
+selected_work:
+  - robotics-lab-estun
+  - fre2026-insect-detection
+  - projective-geometry
+
 timeline:
   - when: Mar 2026 – Jun 2026
     what: Robotics Team Member, FRE2026
