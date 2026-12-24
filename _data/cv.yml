@@ -48,7 +48,7 @@ skills:
   - group: Simulation
     items: [MuJoCo, Gazebo, CARLA, Simscape Multibody, Estun Editor]
   - group: Core competencies
-    items: [Motion control (PID, LQG, MPC), State estimation, System identification, Kinematics, Motion planning, Localization, SLAM, Sensor fusion, Robot perception, Computer vision, Camera calibration, Machine learning, Deep learning, Teleoperation, Human-robot interaction, PLC programming]
+    items: ["Motion control (PID, LQG, MPC)", State estimation, System identification, Robot kinematics, Computer vision, Deep learning, Teleoperation]
 
 certifications:
   - name: IELTS Academic, Band 8.0 (C1)
