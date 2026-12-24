@@ -12,7 +12,7 @@ place: Politecnico di Milano
 cover: /assets/images/projects/cv-autonomous-driving/cover.svg
 cover_fit: contain
 cover_bg: "#0a0a0a"
-summary: In progress. Applying camera-based perception to autonomous driving, focusing on the visual analysis of the vehicles around the car.
+summary: Applying camera-based perception to autonomous driving, focusing on the visual analysis of the vehicles around the car.
 tags: [Computer vision, Autonomous driving, Python]
 ---
 

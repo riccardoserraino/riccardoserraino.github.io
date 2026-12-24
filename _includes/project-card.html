@@ -5,7 +5,6 @@
     {% if include.featured %}<span class="card-ribbon">{% if p.kind contains 'thesis' %}{% include icon.html name="graduation-cap" %} Thesis{% else %}{% include icon.html name="star" %} Flagship{% endif %}</span>{% elsif p.status == 'ongoing' %}<span class="card-ribbon card-ribbon--ongoing">In progress</span>{% endif %}
   </div>
   <div class="card-body">
-    <p class="card-kind">{{ p.kind }}</p>
     <h3 class="card-title">{% if include.featured %}{{ p.title }}{% else %}{{ p.short_title | default: p.title }}{% endif %}</h3>
     <p class="card-text">{{ p.summary }}</p>
     {% if include.featured and p.metrics %}

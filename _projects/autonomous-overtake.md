@@ -12,7 +12,7 @@ place: Politecnico di Milano
 cover: /assets/images/projects/autonomous-overtake/cover.svg
 cover_fit: contain
 cover_bg: "#0a0a0a"
-summary: In progress. ROS2 nodes for adaptive cruise control and lane keeping, tested in two simulators (the light WebDriveSim and CARLA), as the base for an autonomous overtaking manoeuvre.
+summary: ROS2 nodes for adaptive cruise control and lane keeping, tested in two simulators (the light WebDriveSim and CARLA), as the base for an autonomous overtaking manoeuvre.
 tags: [ROS2, Python, Docker, CARLA, WebDriveSim]
 links:
   - label: Repository
