@@ -42,6 +42,8 @@ pipeline:
 
 The Quanser **2-DOF Robot** emulates a CNC machine: two rotary servos drive a **four-bar linkage**, and the pen at the end has to follow a path in the plane. The two motors are coupled through the linkage, so it is a **MIMO** system.
 
+{% include figure.html src="/assets/images/projects/robot-2dof-control/four-bar-linkage.webp" caption="The Quanser 2-DOF robot: two rotary servo units drive the four-bar linkage, joints A to E, with the end effector at E. Image: Quanser documentation." %}
+
 ## Model first
 
 Each motor was modelled as `G(s) = k / (s(τs + 1))` and its parameters were identified with a periodic **multisine** experiment, with the linkage attached. Coulomb friction and a 3.5 ms input delay were fitted on top. The **forward kinematics and Jacobian** of the linkage were written in closed form, inverse kinematics was solved numerically, and the singularities were mapped to define a safe working area.
