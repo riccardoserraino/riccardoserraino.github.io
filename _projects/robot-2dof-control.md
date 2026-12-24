@@ -9,9 +9,10 @@ role: Developer, team of four
 period: 2026
 place: Politecnico di Milano
 team: with Giuliano Livi, Enrico Castelli, Matteo Giovanelli
-cover: /assets/images/projects/robot-2dof-control/cover.svg
+cover: /assets/images/projects/robot-2dof-control/four-bar-linkage.webp
 cover_fit: contain
-cover_bg: "#0a0a0a"
+cover_bg: "#ffffff"
+cover_caption: "The Quanser 2-DOF robot: two rotary servo units drive the four-bar linkage, joints A to E, with the end effector at E. Image: Quanser documentation."
 summary: Identified the motors and kinematics of a Quanser 2-DOF robot driven through a four-bar linkage, built a simulation model, and compared PID with feedforward, pole placement with observer, LQG with Kalman filter and MPC.
 tags: [MATLAB, Simulink, Simscape Multibody, QUARC, System identification, LQG, MPC]
 links:
@@ -42,7 +43,7 @@ pipeline:
 
 The Quanser **2-DOF Robot** emulates a CNC machine: two rotary servos drive a **four-bar linkage**, and the pen at the end has to follow a path in the plane. The two motors are coupled through the linkage, so it is a **MIMO** system.
 
-{% include figure.html src="/assets/images/projects/robot-2dof-control/four-bar-linkage.webp" caption="The Quanser 2-DOF robot: two rotary servo units drive the four-bar linkage, joints A to E, with the end effector at E. Image: Quanser documentation." %}
+{% include figure.html src="/assets/images/projects/robot-2dof-control/cover.svg" caption="Schematic: the linkage drives the pen C along the reference path, compared across the four controllers." %}
 
 ## Model first
 

@@ -48,6 +48,7 @@
 .report-cover--contain img { object-fit: contain; padding: 32px; }
 .report-cover--cover img { object-fit: cover; object-position: center 60%; }
 .report-cover[style] img { padding: 0; }
+.report-cover-caption { margin: 10px 0 0; font-size: 0.85rem; line-height: 1.45; color: var(--muted); }
 
 /* key numbers */
 .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0 32px; margin: 56px 0 0; }
