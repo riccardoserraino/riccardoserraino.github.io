@@ -1,32 +1,18 @@
-/* Social buttons in the footer (markup in _includes/social-footer.html) */
-.rounded-social-buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
+/* Social links in the footer (markup in _includes/social-footer.html) */
+.rounded-social-buttons { display: flex; flex-wrap: wrap; gap: 4px; }
 
 .rounded-social-buttons .social-button {
   display: inline-grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--text-2);
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-2);
+  color: var(--ink);
   font-size: 1.05rem;
-  transition: transform 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
-
 .rounded-social-buttons .social-button:hover,
 .rounded-social-buttons .social-button:focus-visible {
-  transform: translateY(-3px);
-  color: var(--accent);
-  border-color: var(--accent);
-  box-shadow: 0 10px 24px var(--glow);
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
 }
-
-.rounded-social-buttons .social-button.linkedin:hover { color: #0a66c2; border-color: #0a66c2; }
-.rounded-social-buttons .social-button.instagram:hover { color: #e1306c; border-color: #e1306c; }

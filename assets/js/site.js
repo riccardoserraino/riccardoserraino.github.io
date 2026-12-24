@@ -4,8 +4,7 @@
   /* ---- theme toggle (system preference by default, remembered per browser) ---- */
   function currentTheme() {
     var t = root.getAttribute('data-theme');
-    if (t) return t;
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return t === 'light' ? 'light' : 'dark';   // dark unless the visitor picked light
   }
   var toggle = document.querySelector('.theme-toggle');
   if (toggle) {

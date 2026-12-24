@@ -35,11 +35,13 @@ timeline:
 
 skills:
   - group: Programming
-    items: [Python, C/C++, MATLAB/Simulink, SQL, Verilog, SFC/ST, Docker]
+    items: [Python, C/C++, MATLAB/Simulink, SQL, Verilog, SFC/ST]
   - group: Robotics & AI
-    items: [ROS2, YOLO, Computer Vision, Robot Perception, Machine Learning, Luxonis OAK-D, RViz, Foxglove Studio, Gazebo]
-  - group: Lab & Hardware
-    items: [Vicon motion capture, sEMG armband, FPGA / RISC-V, CODESYS PLC, Fusion 360]
+    items: [ROS2, Docker, YOLO, Luxonis OAK-D, RViz, Foxglove Studio, Vicon, EMG armband]
+  - group: Simulation
+    items: [MuJoCo, Gazebo, CARLA, Simscape Multibody, Estun Editor]
+  - group: Core competencies
+    items: [Motion control (PID, LQG, MPC), State estimation, System identification, Kinematics, Motion planning, Localization, SLAM, Sensor fusion, Robot perception, Computer vision, Camera calibration, Machine learning, Deep learning, Teleoperation, Human-robot interaction, PLC programming]
 
 certifications:
   - name: IELTS Academic, Band 8.0 (C1)
@@ -58,8 +60,10 @@ languages:
   - name: Italian
     level: Native
   - name: English
-    level: Fluent · IELTS 8.0
+    level: C1 · IELTS Academic 8.0
   - name: French
     level: Currently learning
+  - name: German
+    level: Beginner
   - name: Chinese (Mandarin)
-    level: About HSK 1 · on pause, planning to pick it up again
+    level: Basic · A1 course, Dec 2025

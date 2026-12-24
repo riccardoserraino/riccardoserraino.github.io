@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter Tight, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#0a0a0a"/>
+  <path d="M0 360H1200" stroke="#3a3a3a" stroke-width="2"/>
+  <path d="M560 360 L640 360 L1200 750 L0 750 Z" fill="#141414"/>
+  <g stroke="#8a8a87" stroke-width="5" stroke-dasharray="30 30"><path d="M600 360V750"/></g>
+  <!-- cars seen from behind -->
+  <g fill="#3a3a3a" stroke="#f2f2f0" stroke-width="4">
+    <rect x="300" y="430" width="200" height="120"/><rect x="700" y="400" width="140" height="84"/><rect x="560" y="375" width="70" height="44"/>
+  </g>
+  <g fill="#0a0a0a"><rect x="330" y="445" width="140" height="40"/><rect x="720" y="410" width="100" height="28"/></g>
+  <!-- detections -->
+  <g fill="none" stroke="#b5d6ea" stroke-width="4"><rect x="288" y="418" width="224" height="144"/><rect x="690" y="390" width="160" height="104"/><rect x="552" y="367" width="86" height="60"/></g>
+  <g font-size="22" fill="#0a0a0a"><rect x="288" y="384" width="150" height="34" fill="#b5d6ea"/><text x="298" y="408">car · 12 m</text><rect x="690" y="356" width="150" height="34" fill="#b5d6ea"/><text x="700" y="380">car · 25 m</text></g>
+  <!-- HUD corners -->
+  <g stroke="#f2f2f0" stroke-width="5" fill="none"><path d="M60 140V70H130M1070 70H1140V140M60 610V680H130M1140 610V680H1070"/></g>
+  <text x="90" y="120" fill="#8a8a87" font-size="22">front camera · in progress</text>
+</svg>

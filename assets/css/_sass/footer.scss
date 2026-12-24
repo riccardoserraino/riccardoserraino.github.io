@@ -1,20 +1,21 @@
 /* Footer */
 .site-footer {
-  margin-top: 120px;
-  padding: 36px 24px 44px;
-  border-top: 1px solid var(--line);
-  text-align: center;
+  margin: 140px auto 0;
+  width: calc(100% - 64px);
+  max-width: $content-width - 64px;
+  padding: 24px 0 48px;
+  border-top: 1px solid var(--ink);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 24px;
+  align-items: start;
 }
+.site-footer .rounded-social-buttons { grid-column: 2; grid-row: 1 / span 2; }
 
-.copy {
-  margin: 18px 0 0;
-  color: var(--muted);
-  font-family: $font-mono;
-  font-size: 0.74rem;
-}
+.copy { margin: 0; color: var(--ink-2); font-size: 0.9rem; }
+.copy--meta { color: var(--muted); font-size: 0.78rem; }
 
-.copy--meta {
-  margin-top: 4px;
-  font-size: 0.66rem;
-  opacity: 0.8;
+@include media-query($on-palm) {
+  .site-footer { grid-template-columns: minmax(0, 1fr); width: calc(100% - 32px); padding: 20px 0 40px; }
+  .site-footer .rounded-social-buttons { grid-column: 1; grid-row: auto; justify-content: flex-start; }
 }

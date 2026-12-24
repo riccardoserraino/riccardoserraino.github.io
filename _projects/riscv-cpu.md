@@ -17,7 +17,7 @@ links:
     url: https://drive.google.com/file/d/1Zgx8-IQiTUCd5IgYAtTKtxsAx3KvLRBM/view?usp=sharing
     icon: file-text
   - label: Repository
-    url: https://github.com/riccardoserraino/RISCV-Single-Cycle-CPU-Core-on-Verilog
+    url: https://github.com/riccardoserraino/Single_Cycle_CPU_Core
     icon: github
 metrics:
   - value: 32-bit

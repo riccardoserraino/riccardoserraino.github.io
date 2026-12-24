@@ -3,7 +3,7 @@ title: Truss Bridge Dynamic Analysis
 short_title: Truss Bridge Dynamics
 subtitle: Finite element model of a single-span steel truss bridge under seismic and moving train loads, with a redesign that cuts vibration.
 degree: msc
-order: 4
+order: 9
 kind: Course project · Dynamics of Mechanical Systems
 role: Author
 period: MSc coursework, 2025 – 2026
@@ -14,7 +14,7 @@ summary: FEM modal and frequency-response study of a steel truss bridge, finding
 tags: [MATLAB, FEM, Modal analysis, FRF, Seismic response, Structural optimisation]
 links:
   - label: Repository
-    url: https://github.com/riccardoserraino/Truss_Brigde_Stability_Analysis
+    url: https://github.com/riccardoserraino/Truss_Brigde_Stability
     icon: github
   - label: Report
     url: https://drive.google.com/file/d/1ILzm5E_JZh8a6ovyjlHR7cFHjC-hCF4H/view?usp=sharing

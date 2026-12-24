@@ -3,7 +3,7 @@ title: Wheel Odometry for a Skid-Steering Robot
 short_title: Odometry Estimator
 subtitle: A ROS 2 node that estimates the pose of a tracked robot from its motor speeds, checked live against ground truth.
 degree: msc
-order: 2
+order: 8
 kind: Course project · Robotics
 role: Developer
 period: Apr 2026

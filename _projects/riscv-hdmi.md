@@ -17,7 +17,7 @@ links:
     url: https://drive.google.com/file/d/1w2TtdcQ2QrlF73KoMJBM5KisJqT4Dvpf/view?usp=sharing
     icon: file-text
   - label: Repository
-    url: https://github.com/riccardoserraino/HDMI-Interface-design-on-Verilog
+    url: https://github.com/riccardoserraino/HDMI_Interface
     icon: github
 metrics:
   - value: 640×480

@@ -23,7 +23,7 @@ links:
     url: https://docs.google.com/presentation/d/1xnjj_YqmfuwMnQDb104f-VHUoS_RU7xX/edit?usp=sharing&ouid=103037998880995221201&rtpof=true&sd=true
     icon: presentation
   - label: Repository
-    url: https://github.com/riccardoserraino/sEMG_Motion_Tracking
+    url: https://github.com/riccardoserraino/Hand_Motion_Tracking
     icon: github
 metrics:
   - value: 4/4

@@ -19,7 +19,7 @@ layout: default
   </nav>
 
   <header class="report-hero">
-    <p class="report-kind"><span class="deg-dot"></span>{{ page.kind }}</p>
+    <p class="report-kind"><span class="deg-dot"></span>{{ page.kind }}{% if page.status == "ongoing" %} <span class="badge-ongoing">In progress</span>{% endif %}</p>
     <h1 class="report-title">{{ page.title }}</h1>
     {% if page.subtitle %}<p class="report-sub">{{ page.subtitle }}</p>{% endif %}
 

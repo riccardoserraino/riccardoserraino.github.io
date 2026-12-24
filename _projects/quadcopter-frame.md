@@ -3,7 +3,7 @@ title: Quadcopter Frame
 short_title: Quadcopter Frame
 subtitle: Parametric CAD design of a lightweight quadcopter frame, built around stiffness-to-weight and manufacturability.
 degree: msc
-order: 5
+order: 10
 kind: Course project · CAD
 role: Designer
 period: MSc coursework, 2025 – 2026

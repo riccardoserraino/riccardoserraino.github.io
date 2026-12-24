@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter Tight, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#0a0a0a"/>
+  <!-- road, perspective -->
+  <path d="M520 80 L680 80 L1150 750 L50 750 Z" fill="#141414"/>
+  <g stroke="#f2f2f0" stroke-width="6"><path d="M520 80L50 750M680 80L1150 750"/></g>
+  <g stroke="#8a8a87" stroke-width="6" stroke-dasharray="40 40"><path d="M573 80L417 750M627 80L783 750"/></g>
+  <!-- lead car -->
+  <g transform="translate(600 300)"><rect x="-40" y="-60" width="80" height="120" fill="#3a3a3a" stroke="#f2f2f0" stroke-width="4"/><rect x="-28" y="-40" width="56" height="26" fill="#0a0a0a"/></g>
+  <!-- planned path -->
+  <path d="M600 650 C600 520 760 480 760 360 C760 260 620 230 600 140" fill="none" stroke="#b5d6ea" stroke-width="5" stroke-dasharray="14 10"/>
+  <!-- ego car -->
+  <g transform="translate(600 620)"><rect x="-55" y="-85" width="110" height="170" fill="#f2f2f0"/><rect x="-40" y="-55" width="80" height="34" fill="#0a0a0a"/><circle cx="0" cy="-5" r="9" fill="#b5d6ea"/></g>
+  <!-- distance -->
+  <path d="M470 365V535" stroke="#b5d6ea" stroke-width="3"/><path d="M460 365H480M460 535H480" stroke="#b5d6ea" stroke-width="3"/>
+  <text x="300" y="460" fill="#b5d6ea" font-size="26">gap d</text>
+  <g fill="#8a8a87" font-size="22"><text x="840" y="160">ACC</text><text x="840" y="196">lane keeping</text><text x="840" y="232">overtake</text></g>
+  <rect x="820" y="128" width="210" height="120" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+</svg>

@@ -18,7 +18,7 @@ links:
     url: https://drive.google.com/file/d/1_Y5TupEP1J0GJu6uWnu5huAnkOlGUJwy/view?usp=sharing
     icon: file-text
   - label: Repository
-    url: https://github.com/riccardoserraino/muscle_synergy_extraction_analysis
+    url: https://github.com/riccardoserraino/Synergy_Learning
     icon: github
 metrics:
   - value: "4"

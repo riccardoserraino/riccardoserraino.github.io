@@ -1,4 +1,6 @@
 ---
+# Hidden: the repository is now private and the project is not in the CV. Set to true to show it again.
+published: false
 title: UAV Dynamics Simulator
 short_title: UAV Simulator
 subtitle: A lightweight Python simulator of a quadrotor and a fully-actuated hexacopter, built from the rigid-body equations.

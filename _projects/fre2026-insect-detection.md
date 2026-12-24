@@ -20,7 +20,7 @@ links:
     url: https://github.com/riccardoserraino/Insect_Classifier
     icon: github
   - label: YOLO training
-    url: https://github.com/riccardoserraino/Insect_Detection_YOLO
+    url: https://github.com/riccardoserraino/Insect_Detection_YOLO11
     icon: brain
   - label: OAK-D / ROS 2 node
     url: https://github.com/riccardoserraino/OAK_Detection
