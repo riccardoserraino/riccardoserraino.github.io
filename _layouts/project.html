@@ -41,7 +41,7 @@ layout: default
   </header>
 
   {% if page.cover %}
-  <figure class="report-cover report-cover--{{ page.cover_fit | default: 'contain' }}"{% if page.cover_bg %} style="background: {{ page.cover_bg }}"{% endif %}>
+  {% assign hero_fit = page.hero_fit | default: page.cover_fit | default: 'contain' %}<figure class="report-cover report-cover--{{ hero_fit }}"{% if page.cover_bg %} style="background: {{ page.cover_bg }}"{% endif %}>
     <img src="{{ page.cover | relative_url }}" alt="{{ page.short_title | default: page.title }}">
   </figure>
   {% endif %}

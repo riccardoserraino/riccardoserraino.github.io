@@ -9,8 +9,9 @@ role: Developer, team of four
 period: 2026
 place: Politecnico di Milano
 team: with Giuliano Livi, Enrico Castelli, Matteo Giovanelli
-cover: /assets/images/projects/robotics-lab-estun/cover.svg
-cover_fit: contain
+cover: /assets/images/projects/robotics-lab-estun/estun-cell.webp
+cover_fit: cover
+hero_fit: contain   # vertical photo: show it whole on the project page
 cover_bg: "#0a0a0a"
 summary: Pick and place driven by an industrial camera on an Estun ER4-550, then hand teleoperation from a webcam with MediaPipe, first through the Estun software and then through ROS2 to cut the delay.
 tags: [Estun Editor, HIKrobot SCMVS, Python, MediaPipe, ROS2, MoveIt, Docker]
@@ -53,6 +54,8 @@ The robot is driven by a hand in front of a normal webcam, tracked with **MediaP
 
 - **Gestures**: each coded gesture is a small jog step (+X, −Y, wrist joints, gripper open or close).
 - **Palm position**: the wrist position sets the tool's x and y, the apparent hand size sets z, a pinch closes the gripper.
+
+{% include video.html src="/assets/images/projects/robotics-lab-estun/hand-teleoperation.mp4" poster="/assets/images/projects/robotics-lab-estun/hand-teleoperation-poster.webp" caption="Hand teleoperation in the lab: the robot follows the hand tracked by the webcam." %}
 
 In both modes the PC runs a TCP server and the robot program connects to it and asks for the next command.
 

@@ -38,6 +38,10 @@ To replace your CV, overwrite `assets/CV.pdf` with a file of the same name.
    For two images side by side:
    `{% include figure-pair.html a="/path/one.webp" a_caption="..." b="/path/two.webp" b_caption="..." %}`
 
+   For a video (MP4, ideally under 3 MB):
+   `{% include video.html src="/assets/images/projects/<name>/clip.mp4" poster="/assets/images/projects/<name>/clip-poster.webp" caption="..." %}`
+   The poster is the still image shown before pressing play (optional).
+
 Then change the `order:` of the other projects in the same degree if needed.
 
 Icons available for `links:`: `github`, `file-text`, `book-open`, `presentation`, `mail`, `box`, `camera`, `brain`, `tractor`, `link`, `download`.

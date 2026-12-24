@@ -90,7 +90,8 @@
 
 /* featured (thesis / flagship): wide, image left, text right */
 .card--featured { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; }
-.card--featured .card-media { aspect-ratio: auto; min-height: 380px; }
+.card--featured .card-media { aspect-ratio: 4 / 3; align-self: start; }
+.card-media--cover img { object-position: center 60%; }
 .card--featured .card-body { margin-top: 0; }
 .card--featured .card-title { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.05; letter-spacing: -0.03em; }
 .card--featured .card-text { font-size: 1.05rem; }

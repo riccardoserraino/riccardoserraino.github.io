@@ -1,0 +1,8 @@
+<figure class="fig fig--video{% if include.narrow %} fig--narrow{% endif %}">
+<div class="fig-plate fig-plate--video">
+<video controls muted playsinline preload="none"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
+<source src="{{ include.src | relative_url }}" type="video/mp4">
+</video>
+</div>
+{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

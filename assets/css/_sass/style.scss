@@ -219,6 +219,9 @@ img { max-width: 100%; display: block; }
 .fig-plate { display: block; padding: 16px; background: var(--plate); }
 .fig-plate:hover { opacity: 0.92; }
 .fig-plate img { width: 100%; height: auto; margin: 0 auto; }
+.fig-plate--video { padding: 0; background: #000; }
+.fig-plate--video:hover { opacity: 1; }
+.fig-plate--video video { display: block; width: 100%; height: auto; }
 .fig figcaption { margin-top: 10px; font-size: 0.85rem; line-height: 1.45; color: var(--muted); }
 
 .fig-pair {

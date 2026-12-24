@@ -100,21 +100,21 @@ layout: default
 
 <section class="section split">
   <div>
-    <h2 class="section-title"><span class="idx">05</span> Certifications</h2>
+    <h2 class="section-title"><span class="idx">05</span> Languages</h2>
+    <ul class="langs">
+      {% for l in cv.languages %}
+      <li class="reveal"><span>{{ l.name }}</span><small>{{ l.level }}</small></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h2 class="section-title"><span class="idx">06</span> Certifications</h2>
     <ul class="certs">
       {% for c in cv.certifications %}
       <li class="reveal">
         {% if c.url %}<a href="{{ c.url | relative_url }}" target="_blank" rel="noopener">{{ c.name }} {% include icon.html name="arrow-up-right" %}</a>{% else %}<span>{{ c.name }}</span>{% endif %}
         <small>{{ c.by }} · {{ c.when }}</small>
       </li>
-      {% endfor %}
-    </ul>
-  </div>
-  <div>
-    <h2 class="section-title"><span class="idx">06</span> Languages</h2>
-    <ul class="langs">
-      {% for l in cv.languages %}
-      <li class="reveal"><span>{{ l.name }}</span><small>{{ l.level }}</small></li>
       {% endfor %}
     </ul>
   </div>

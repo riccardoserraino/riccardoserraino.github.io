@@ -154,7 +154,7 @@
 .skill-group h3 { font-size: 1rem; font-weight: 600; margin-bottom: 12px; letter-spacing: 0; }
 @include media-query($on-palm) { .skills { grid-template-columns: minmax(0, 1fr); } }
 
-.split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 48px; }
 @include media-query($on-palm) { .split { grid-template-columns: minmax(0, 1fr); gap: 0; } .split > div + div { margin-top: 96px; } }
 
 .certs, .langs { list-style: none; margin: 0; padding: 0; }

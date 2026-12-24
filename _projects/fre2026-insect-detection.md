@@ -10,9 +10,10 @@ role: Robotics Team Member, perception lead
 period: Mar 2026 – Jun 2026
 place: AIRLab, Politecnico di Milano · Field Robot Event 2026, Germany
 team: with Giuliano Livi
-cover: /assets/images/projects/fre2026-insect-detection/cover.svg
-cover_fit: contain
-cover_bg: "linear-gradient(180deg, #0d1b2a 0%, #14304a 44%, #1f4d2b 44%, #0f2a17 100%)"
+cover: /assets/images/projects/fre2026-insect-detection/robot-field.webp
+cover_fit: cover
+hero_fit: contain   # vertical photo: show it whole on the project page
+cover_bg: "#0a0a0a"
 summary: Trained and deployed a YOLO11 detector on an OAK-D Pro camera to spot bees, butterflies and ladybugs in the field, integrated into the robot through ROS 2 and Docker.
 tags: [ROS 2, YOLO11, Luxonis OAK-D Pro, DepthAI, C++, Python, Docker, RViz, Foxglove]
 links:
@@ -75,6 +76,8 @@ YOLO11 (nano) won because it runs fast on edge devices, stays robust in cluttere
 The deployment layer runs inside a **Docker** container with a **ROS 2** workspace. A C++ node builds a **DepthAI pipeline** on the OAK-D Pro that combines the RGB stream, on-device YOLO11 inference and stereo depth, then publishes images and detections to ROS 2. Variants of the node support a **dual-camera** setup and an **OCR service** (C++ client → Python EasyOCR server through a custom `OcrReadService`) that crops text regions and maps them to an insect class.
 
 When an insect is detected, the robot shows the judges which one it found through an **LED signal**. The system was debugged and validated with **RViz** and **Foxglove Studio**, through field tests and competition trials.
+
+{% include figure.html src="/assets/images/projects/fre2026-insect-detection/cover.svg" caption="What the camera has to do: find and name the insect targets placed along the crop rows (illustration)." %}
 
 ## What I take away
 

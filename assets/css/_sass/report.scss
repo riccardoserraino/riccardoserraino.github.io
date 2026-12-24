@@ -46,7 +46,7 @@
 .report-cover { margin: 8px 0 0; background: var(--plate); overflow: hidden; }
 .report-cover img { width: 100%; max-height: 600px; }
 .report-cover--contain img { object-fit: contain; padding: 32px; }
-.report-cover--cover img { object-fit: cover; }
+.report-cover--cover img { object-fit: cover; object-position: center 60%; }
 .report-cover[style] img { padding: 0; }
 
 /* key numbers */
