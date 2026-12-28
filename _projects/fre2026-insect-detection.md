@@ -14,7 +14,7 @@ cover: /assets/images/projects/fre2026-insect-detection/robot-field.webp
 cover_fit: cover
 hero_fit: contain   # vertical photo: show it whole on the project page
 cover_bg: "#0a0a0a"
-summary: Trained and deployed a YOLO11 detector on an OAK-D Pro camera to spot bees, butterflies and ladybugs in the field, integrated into the robot through ROS 2 and Docker.
+summary: Compared several models on field data, then trained YOLO11 and deployed it on a Luxonis OAK-D Pro, in a ROS 2 node that combines RGB images, on-camera inference and stereo depth.
 tags: [ROS 2, YOLO11, Luxonis OAK-D Pro, DepthAI, C++, Python, Docker, RViz, Foxglove]
 links:
   - label: Project hub

@@ -12,7 +12,7 @@ team: with Giuliano Livi, Enrico Castelli, Matteo Giovanelli
 cover: /assets/images/projects/galaxy-classification/cover.webp
 cover_fit: cover
 cover_bg: "#ffffff"
-summary: Cleaned a corrupted training set, then trained ConvNeXt CNNs and DINOv3 Vision Transformers with pseudo-labels and test-time augmentation, reaching a weighted F1 of 0.873 on the public leaderboard.
+summary: In a team of four, cleaned a corrupted dataset and compared CNNs (EfficientNet, ConvNeXt) and Vision Transformers (DINOv3) with pseudo-labels and self-training, reaching a weighted F1 of 0.873 with a DINOv3 ViT-L.
 tags: [Python, PyTorch, timm, scikit-learn, Vision Transformers, Pseudo-labelling]
 links:
   - label: Repository

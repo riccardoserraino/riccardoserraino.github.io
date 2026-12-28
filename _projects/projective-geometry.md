@@ -10,7 +10,7 @@ period: 2026
 place: Politecnico di Milano
 cover: /assets/images/projects/projective-geometry/reprojection.webp
 cover_fit: cover
-summary: MATLAB pipeline that finds the vanishing line of a ground plane, rectifies it, estimates the camera calibration matrix and localizes the plane, using only pairs of symmetric points picked by hand or matched with SIFT and RANSAC.
+summary: Estimates the calibration matrix of an uncalibrated pinhole camera and its 3D pose with respect to a ground plane from pairs of symmetric points in two images, using vanishing points, homographies and least squares, with the pairs found automatically by SIFT and RANSAC.
 tags: [MATLAB, Projective geometry, Camera calibration, SIFT, RANSAC, Computer Vision Toolbox]
 links:
   - label: Repository
